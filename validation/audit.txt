@@ -1,0 +1,2 @@
+Masks, excluded, accepted: 5760 5040 356
+270 aggregate work checks passed

@@ -1,0 +1,25 @@
+Atkinson KE. A survey of numerical methods for solving nonlinear integral equations. J Integral Equations Appl. 1992;4:15–46. doi:10.1216/jiea/1181075664
+Bazm S, Hosseini A, Azevedo JS, Pahlevani F. Existence, uniqueness, and numerical approximation of solutions of a nonlinear functional integral equation. J Comput Appl Math. 2024;439:115602. doi:10.1016/j.cam.2023.115602
+Anderson DG. Iterative procedures for nonlinear integral equations. J ACM. 1965;12:547–560. doi:10.1145/321296.321305
+Fang H, Saad Y. Two classes of multisecant methods for nonlinear acceleration. Numer Linear Algebra Appl. 2009;16:197–221. doi:10.1002/nla.617
+Walker HF, Ni P. Anderson acceleration for fixed-point iterations. SIAM J Numer Anal. 2011;49:1715–1735. doi:10.1137/10078356X
+Toth A, Kelley CT. Convergence analysis for Anderson acceleration. SIAM J Numer Anal. 2015;53:805–819. doi:10.1137/130919398
+Evans C, Pollock S, Rebholz LG, Xiao M. A proof that Anderson acceleration improves the convergence rate in linearly converging fixed-point methods (but not in those converging quadratically). SIAM J Numer Anal. 2020;58:788–810. doi:10.1137/19M1245384
+Pollock S, Rebholz LG. Anderson acceleration for contractive and noncontractive operators. IMA J Numer Anal. 2021;41:2841–2872. doi:10.1093/imanum/draa095
+Zhang J, O’Donoghue B, Boyd S. Globally convergent type-I Anderson acceleration for nonsmooth fixed-point iterations. SIAM J Optim. 2020;30:3170–3197. doi:10.1137/18M1232772
+Pollock S, Rebholz LG. Filtering for Anderson acceleration. SIAM J Sci Comput. 2023;45:A1571–A1590. doi:10.1137/22M1536741
+Chen K, Vuik C. Non-stationary Anderson acceleration with optimized damping. J Comput Appl Math. 2024;451:116077. doi:10.1016/j.cam.2024.116077
+Dallas M, Pollock S, Rebholz LG. Analysis of an adaptive safeguarded Newton-Anderson algorithm of depth one with applications to fluid problems. Adv Comput Sci Eng. 2024;2:246–270. doi:10.3934/acse.2024013
+Awada R, Carrayrou J, Rosier C. Anderson acceleration. Convergence analysis and applications to equilibrium chemistry. Appl Numer Math. 2025;208:60–75. doi:10.1016/j.apnum.2024.01.022
+Fusai D, Tasora A. Anderson-accelerated fixed-point method for solving multibody problems with bilateral constraints and non-smooth frictional contacts. Comput Methods Appl Mech Eng. 2026;450:118576. doi:10.1016/j.cma.2025.118576
+Appelö D, Cheng Y. lrAA: Low-rank Anderson acceleration. SIAM J Sci Comput. 2026;48:A1925–A1950. doi:10.1137/25M173942X
+Stoyanov M, Webster C. Numerical analysis of fixed point algorithms in the presence of hardware faults. SIAM J Sci Comput. 2015;37:C532–C553. doi:10.1137/140991406
+Precup R. The role of matrices that are convergent to zero in the study of semilinear operator systems. Math Comput Model. 2009;49:703–708. doi:10.1016/j.mcm.2008.04.006
+Knoll DA, Keyes DE. Jacobian-free Newton–Krylov methods: a survey of approaches and applications. J Comput Phys. 2004;193:357–397. doi:10.1016/j.jcp.2003.08.010
+Saad Y, Schultz MH. GMRES: A generalized minimal residual algorithm for solving nonsymmetric linear systems. SIAM J Sci Stat Comput. 1986;7:856–869. doi:10.1137/0907058
+Kelley CT. Solution of H-equations by iteration. SIAM J Math Anal. 1979;10. doi:10.1137/0510080
+Friedkin NE, Johnsen EC. Social influence and opinions. J Math Sociol. 1990;15:193–206. doi:10.1080/0022250X.1990.9990069
+Zachary WW. An information flow model for conflict and fission in small groups. J Anthropol Res. 1977;33:452–473. doi:10.1086/jar.33.4.3629752
+NetworkX developers. Karate club graph. NetworkX 3.7, social network generators. https://networkx.org/documentation/stable/_modules/networkx/generators/social.html
+Dolan ED, Moré JJ. Benchmarking optimization software with performance profiles. Math Program. 2002;91:201–213. doi:10.1007/s101070100263
+Demšar J. Statistical comparisons of classifiers over multiple data sets. J Mach Learn Res. 2006;7:1–30. https://www.jmlr.org/papers/v7/demsar06a.html
